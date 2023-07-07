@@ -1,4 +1,4 @@
-<h1><a href="https://github.com/wisdom08/insta-backend/wiki">bookbook</a></h1>
+<h1><a href="https://github.com/ccommit/bookbook/wiki">bookbook</a></h1>
 
 <details>
 <summary>conventions</summary>
