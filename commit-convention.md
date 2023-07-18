@@ -21,6 +21,7 @@ body // 본문
 | Docs     | 문서, 주석 관련 작업 |
 | Refactor | 리팩토링             |
 | Test     | 테스트 관련 작업     |
+| Update     | 추가 작업    |
 | Chore    | 기타 작업                     |
 
 - commit message
