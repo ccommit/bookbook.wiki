@@ -8,3 +8,6 @@
 <li><a href="https://github.com/ccommit/bookbook/wiki/git-branch-strategy">git-branch-strategy</a></li>
 <li><a href="https://github.com/ccommit/bookbook/wiki/issue-pr-templates">issue-pr-templates</a></li>
 </ul>
+
+<h3>ERD</h3>
+<a href="https://github.com/ccommit/bookbook/wiki/issue-pr-templates">issue-pr-templates</a>
