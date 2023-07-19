@@ -1,5 +1,6 @@
 
 <h3>설계</h3>
+<a href="https://github.com/ccommit/bookbook/wiki/기능-명세">기능 명세</a>
 <a href="https://github.com/ccommit/bookbook/wiki/erd">ERD-Diagram</a>
 
 <h3>conventions</h3>
