@@ -10,4 +10,4 @@
 </ul>
 
 <h3>ERD</h3>
-<a href="https://github.com/ccommit/bookbook/wiki/issue-pr-templates">issue-pr-templates</a>
+<a href="https://github.com/ccommit/bookbook/wiki/ERD%E2%80%90diagram">issue-pr-templates</a>
