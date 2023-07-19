@@ -1,5 +1,6 @@
 
-
+<h3>설계</h3>
+<a href="https://github.com/ccommit/bookbook/wiki/erd">ERD-Diaram</a>
 
 <h3>conventions</h3>
 <ul>
@@ -9,5 +10,3 @@
 <li><a href="https://github.com/ccommit/bookbook/wiki/issue-pr-templates">issue-pr-templates</a></li>
 </ul>
 
-<h3>설계</h3>
-<a href="https://github.com/ccommit/bookbook/wiki/erd">erd</a>
