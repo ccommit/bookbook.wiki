@@ -9,5 +9,5 @@
 <li><a href="https://github.com/ccommit/bookbook/wiki/issue-pr-templates">issue-pr-templates</a></li>
 </ul>
 
-<h3>ERD</h3>
-<a href="https://github.com/ccommit/bookbook/wiki/ERD%E2%80%90diagram">issue-pr-templates</a>
+<h3>설계</h3>
+<a href="https://github.com/ccommit/bookbook/wiki/erd">erd</a>
