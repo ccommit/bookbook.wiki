@@ -1,1 +1,1 @@
-<img width="819" alt="image" src="https://github.com/ccommit/bookbook/assets/61692282/a7d631e5-672e-44a5-84b3-0a7b5750c898">
+![image](https://github.com/ccommit/bookbook/assets/61692282/b36b3d2e-514a-4113-88ad-a819996ba7f4)
