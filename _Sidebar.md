@@ -1,4 +1,4 @@
-<h3>설계</h3>
+<h3>프로젝트 소개</h3>
 <ul>
 <li><a href="https://github.com/ccommit/bookbook/wiki/기획">기획</a></li>
 <li><a href="https://github.com/ccommit/bookbook/wiki/erd">ERD-Diagram</a></li>
